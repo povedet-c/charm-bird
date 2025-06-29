@@ -129,3 +129,4 @@
 2025-03-22 10:56:49 remove unused code
 2025-06-01 14:39:59 fix misconfiguration
 2025-06-03 17:09:26 fix config bug
+2025-06-29 16:07:56 fix null pointer
